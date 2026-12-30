@@ -8,9 +8,11 @@ An interactive Tableau dashboard of 94,323 hospital admissions (May 2019 to May 
 
 | File | Contents |
 |---|---|
-| `Healthcare_Dashboard.twbx` | Tableau workbook with the data included. Built in Tableau 2026.2 |
-| `data/healthcare_cleaned.csv` | Cleaned dataset, 94,323 rows × 21 columns |
-| `clean_healthcare.py` | Python (pandas) script that cleans the raw file |
+| [Healthcare_Dashboard.twbx](Healthcare_Dashboard.twbx) | Tableau workbook with the data included. Built in Tableau 2026.2 |
+| [HEALTHCARE PROJECT RAW DATA - Expanded.csv](data/Raw%20data/HEALTHCARE%20PROJECT%20RAW%20DATA%20-%20Expanded.csv) | Raw dataset, 100,000 rows × 15 columns |
+| [healthcare_cleaned.csv](data/Cleaned%20data/healthcare_cleaned.csv) | Cleaned dataset, 94,323 rows × 21 columns |
+| [clean_healthcare.py](clean_healthcare.py) | Python (pandas) script that cleans the raw file |
+| [dashboard.png](dashboard.png) | Image of the dashboard |
 
 ## Data cleaning
 
@@ -25,7 +27,11 @@ The raw file has 100,000 rows and 15 columns.
 
 Added columns: `Admission ID`, `Length of Stay`, `Admission Year`, `Age Group`, `Hospital (Raw)`, `Billing Flag`.
 
-To run the script: `python clean_healthcare.py raw.csv healthcare_cleaned.csv`
+To run the script:
+
+```
+python clean_healthcare.py "data/Raw data/HEALTHCARE PROJECT RAW DATA - Expanded.csv" "data/Cleaned data/healthcare_cleaned.csv"
+```
 
 ## Dashboard
 
@@ -49,4 +55,4 @@ To run the script: `python clean_healthcare.py raw.csv healthcare_cleaned.csv`
 
 ## Author
 
-Swastika Ghosal
+[Swastika Ghosal](https://www.linkedin.com/in/swastika-ghosal-731051298)
